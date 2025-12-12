@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="./style.css">
+    
+</head>
+<body>
+    <h1>Welcome To DERRY 🎈</h1>
+   
+     <div class="main">
+                <form onsubmit="handle(event)">
+            <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" placeholder="Enter your Name">
+            </div>
+
+            <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Enter your Last Name">
+            </div>
+
+            <div class="form-group">
+                <label for="mail">Email</label>
+                <input type="text" id="mail" placeholder="Enter your Mail">
+            </div>
+
+            <div class="form-group">
+                <label for="pass">Password</label>
+                <input type="password" id="pass" placeholder="Enter your Password">
+            </div>
+
+            <div class="form-group">
+                <label for="repass">Re-type Password</label>
+                <input type="password" id="repass" placeholder="Re-type your Password">
+            </div>
+
+            <div class="form-group">
+                <label for="con">Contact</label>
+                <input type="text" id="con" placeholder="Enter your Contact">
+            </div>
+
+            <div class="form-group">
+                <label for="gen">Gender</label>
+                <select id="gen">
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+      
+     
+    <script>
+        function handle(event){
+            event.preventDefault();
+            let fname = document.getElementById("fname").value.trim();
+            let lname = document.getElementById("lname").value.trim();
+            let mail = document.getElementById("mail").value.trim();
+            let pass = document.getElementById("pass").value.trim();
+            let repass = document.getElementById("repass").value.trim();
+            let con = document.getElementById("con").value.trim();
+            let gen = document.getElementById("gen").value.trim();
+            if(fname == ""){
+                alert("first name is required!");
+                return;
+            }
+            else if(pass !== repass){
+                alert("Passwords do not match!");
+                return;
+            }
+            else if (!mail.includes("@") && !mail.includes(".")) {
+                alert("Please enter a valid email address!");
+                return;
+            }
+            else if(con.length != 10 || isNaN(con)){
+                alert("Contact number must be 10 digits!");
+                return;
+            }
+            
+    
+            else{
+                 alert("Form successfully submitted")
+            }
+            
+            console.log("First Name: " + fname + "\nLast Name: " + lname + "\nMail: " + mail + "\nPassword: " + pass + "\nRe-type Password: " + repass + "\nContact: " + con + "\nGender: " + gen);
+        }
+    </script>
+</body>
+</html>

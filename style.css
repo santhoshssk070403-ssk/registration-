@@ -1,0 +1,54 @@
+        body{
+         flex-wrap: wrap;
+         background-image: url(./ff2761430ea2217867341dbfb593f820.jpg);
+        }
+        
+        h1{
+           text-align: center;
+          
+
+        }
+        
+
+        .main{
+            width: 400px;
+            margin: auto;
+            border: 2px solid black;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 5px 5px 15px grey;
+            font-family: Arial, sans-serif;
+        }
+        .form-group{
+            margin-bottom: 15px;
+        }
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="password"], select{
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+        input[type="submit"]{
+            padding: 10px 15px;
+            background-color: #0cd6cc;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 10px;
+            width: 100%;
+        }
+        input[type="submit"]:hover{
+            transform: scale(1.05);
+            background-color: #f70d0d;
+        }
+        input, select {
+            font-size: 14px;    
+        }
+ 
